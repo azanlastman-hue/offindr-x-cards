@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Sample Player Card</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <style>
+      html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #000; }
+      .stage { position: fixed; inset: 0; background: #000; }
+      iframe { width: 100%; height: 100%; border: 0; display: block; background: #000; }
+      .hit { display: none; position: fixed; inset: 0; z-index: 5; cursor: pointer; }
+      body.ready .hit { display: block; }
+      @media (min-aspect-ratio: 480/854) {
+        .stage { width: calc(100vh * 480 / 854); left: 50%; transform: translateX(-50%); }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stage">
+      <iframe
+        src="https://example.com/embed/123"
+        allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+        allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </div>
+    <a class="hit" href="https://offindr.com/" target="_top" rel="sponsored nofollow" aria-label="Continue"></a>
+    <script>
+      setTimeout(function () {
+        document.body.classList.add("ready");
+      }, 2500);
+    </script>
+  </body>
+</html>
