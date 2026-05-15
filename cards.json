@@ -1,0 +1,13 @@
+[
+  {
+    "slug": "sample",
+    "title": "Sample Player Card",
+    "description": "Watch the preview.",
+    "embedUrl": "https://example.com/embed/123",
+    "streamUrl": "",
+    "posterUrl": "https://offindr.com/assets/carousel/lauren-alexis.jpg",
+    "landingUrl": "https://offindr.com/",
+    "ratio": "9:16",
+    "clickDelayMs": 2500
+  }
+]
